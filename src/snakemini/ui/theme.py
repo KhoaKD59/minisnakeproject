@@ -1,0 +1,58 @@
+"""Visual palette and layout geometry for Snakemini Studio UI."""
+
+from __future__ import annotations
+
+WINDOW_W = 1040
+WINDOW_H = 720
+HEADER_H = 56
+
+DOCK_X = 18
+DOCK_W = 344
+DOCK_PAD = 16
+DOCK_INNER_W = DOCK_W - 2 * DOCK_PAD
+
+BOARD_X = 382
+BOARD_Y = 68
+
+# Warm Obsidian + Amber-Gold / Emerald-Jade / Rose-Coral Palette
+BG_CANVAS = (17, 19, 24)
+BG_HEADER = (24, 27, 34)
+BG_CARD = (28, 32, 41)
+BG_CARD_ELEVATED = (36, 41, 52)
+BG_TRACK = (20, 23, 30)
+BORDER_SUBTLE = (46, 53, 68)
+BORDER_ACCENT = (71, 85, 105)
+
+TILE_DARK = (22, 25, 32)
+TILE_LIGHT = (26, 30, 38)
+
+TEXT_PRIMARY = (241, 245, 249)
+TEXT_SECONDARY = (148, 163, 184)
+TEXT_MUTED = (100, 116, 139)
+
+HEAD_FILL = (251, 191, 36)       # Amber Gold
+HEAD_EYE_DARK = (17, 19, 24)
+BODY_START = (52, 211, 153)      # Mint Emerald
+BODY_END = (6, 95, 70)           # Deep Forest Jade
+SPINE_RGBA = (255, 255, 255, 42)
+
+APPLE_FRESH = (52, 211, 153)     # Emerald
+APPLE_WARN = (251, 191, 36)      # Amber
+APPLE_CRIT = (251, 113, 133)     # Rose Coral
+
+ACCENT_AMBER = (251, 191, 36)
+ACCENT_EMERALD = (52, 211, 153)
+ACCENT_INDIGO = (129, 140, 248)
+ACCENT_CORAL = (251, 113, 133)
+ACCENT_CYAN = (56, 189, 248)
+
+BTN_NEUTRAL = (38, 44, 58)
+BTN_ACTIVE_BLUE = (37, 99, 235)
+BTN_ACTIVE_EMERALD = (16, 185, 129)
+BTN_ACTIVE_INDIGO = (79, 70, 229)
+BTN_DANGER = (190, 24, 93)
+
+ROUTE_HARVEST_RGBA = (251, 191, 36, 175)
+ROUTE_COIL_RGBA = (129, 140, 248, 145)
+CYCLE_GUIDE_RGBA = (148, 163, 184, 38)
+WHITE = (255, 255, 255)
